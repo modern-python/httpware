@@ -20,6 +20,10 @@
 
 Typed, resilient HTTP clients for Python, sync and async.
 
+<p align="center">
+  <img src="docs/assets/httpware-sticker.png" alt="httpware sticker" width="240">
+</p>
+
 ## Why httpware
 
 - A 4xx or 5xx response raises an exception named after its status, such as
